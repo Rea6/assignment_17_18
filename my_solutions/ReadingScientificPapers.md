@@ -5,7 +5,8 @@ The following are guidelines to effectively read a scientific paper.
 
 1. Summarize briefly what the authors claim. See also point 3.
 
-*Read the title and abstract. Summarize the claims in your own words or paste in the key sentences as a citation if they are very clear to you, for reference.*
+Claim: "Axes are similar for tropical and temperate species, with many trait combinations being viable. However, metabolic traits vary orthogonally to life-history strategies described by widely used functional traits."
+
 
 
 2. What are the authors’ hypotheses (or questions), tests (or ways they attempt to answer the questions), and conclusions? Are these supported? See also point 3.

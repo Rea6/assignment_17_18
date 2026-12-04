@@ -17,5 +17,5 @@ This is Janna Brodbins Repo for Assignment 17-18.
 - NumPy: 2.5.2
 - RDKit: 2026.03.5
 
-My solutions are in the folder my_solutions. 
+My solutions are in the folder my_solutions, the coding file is in the folder data wrangling.  
 Start with the datacleaning.ipynb, then the dataanalysis.ipynb.
